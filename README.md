@@ -25,7 +25,7 @@
 | **[pipewatch](https://github.com/TheVoidThatConsumes/pipewatch)** | Audits CI/CD pipelines for tampering, insecure workflows, and integrity drift. | ✅ |
 | **[VSac, ](https://github.com/TheVoidThatConsumes/vsac)** *formerly XBOM* | Threat intelligence, dependency analysis, SBOM generation, and vulnerability correlation. | ✅ |
 | **Web** | Unified dashboard aggregating findings across the GOSSAMER ecosystem. | ✅ |
-| **Molt** | Configuration drift detection, artifact verification, and container security. | 🚧 |
+| **Basemark** | Configuration drift detection, artifact verification and container security. | ✅ |
 
 ---
 
